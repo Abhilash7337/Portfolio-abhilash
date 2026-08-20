@@ -18,7 +18,7 @@ export default function About() {
           </p>
 
           <p>
-            At <a href="https://algohire.in" target="_blank" rel="noopener noreferrer">AlgoHire</a>,
+            At AlgoHire,
             I worked on <strong>Kaushalam</strong>, a government skilling platform, from January to
             July 2026. My work spanned React frontends, Node.js APIs, PostgreSQL schemas,
             Kafka consumers, background workers, cron automation, and GitHub Actions CI/CD pipelines.
