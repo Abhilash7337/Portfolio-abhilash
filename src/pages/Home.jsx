@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import profilePhoto from '../assets/Profile Photo.png';
+import profilePhoto from '../assets/abhilash Profile.png';
 
 const PROJECTS = [
   {
