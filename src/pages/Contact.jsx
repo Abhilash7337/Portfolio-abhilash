@@ -73,7 +73,7 @@ export default function Contact() {
               color: 'var(--color-fg-bold)',
               marginBottom: '0.5rem',
             }}>
-              Available for opportunities
+              Ready to work — available now
             </p>
             <p style={{
               fontFamily: 'var(--font-body)',
@@ -81,8 +81,8 @@ export default function Contact() {
               color: 'var(--color-fg-light)',
               lineHeight: 'var(--leading-snug)',
             }}>
-              Graduating August 2026 from Mahindra University. Currently interning at AlgoHire.
-              Open to full-time roles starting late 2026.
+              Graduating August 2026 from Mahindra University. Finished my internship at AlgoHire.
+              Actively looking for full-time roles.
             </p>
           </div>
 

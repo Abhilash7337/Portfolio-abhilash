@@ -46,7 +46,7 @@ export default function Home() {
             </h1>
 
             <p className="hero-tagline">
-              Full-Stack Developer building scalable systems at{' '}
+              Full-Stack Developer. Built production systems at{' '}
               <a
                 href="https://algohire.in"
                 target="_blank"
@@ -55,7 +55,7 @@ export default function Home() {
               >
                 AlgoHire
               </a>
-              {' '}with React, Node.js, Kafka, and PostgreSQL.
+              {' '}with React, Node.js, Kafka, and PostgreSQL. Ready for what's next.
             </p>
 
             <div className="hero-cta">
